@@ -1,6 +1,6 @@
 # A-CyberSec-Platform-for-Students
 A personal recreation of a platform one of my a university assistants made for my class. A platform from which we could practice CTFs.
-Both of us hosted it using **proxmox** except it whereas his used the prxxmox' firewall and netbird mine uses a VM running **pfsense** (opensense works too), for bigger 
+Both of us hosted it using **proxmox** except whereas his used the proxmox' firewall and netbird mine uses a VM running **pfsense** (opensense works too), for bigger 
 control and customizebility so onto the lab:
 
 # Proxmox CTF Lab
